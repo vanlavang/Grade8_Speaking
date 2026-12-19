@@ -1,0 +1,1615 @@
+{
+  "student": "Student 1 – Listening to Music",
+  "voice": "Kokoro Bella (af_bella, en-us)",
+  "totalWords": 201,
+  "vocabulary": [
+    {
+      "word": "a",
+      "ipa": "/ə/",
+      "pos": "article",
+      "vi": "một (mạo từ không xác định)",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/a.mp3"
+    },
+    {
+      "word": "about",
+      "ipa": "/əˈbaʊt/",
+      "pos": "preposition",
+      "vi": "về, khoảng",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/about.mp3"
+    },
+    {
+      "word": "activities",
+      "ipa": "/ækˈtɪv.ə.tiz/",
+      "pos": "noun",
+      "vi": "các hoạt động (số nhiều của activity)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/activities.mp3"
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "noun",
+      "vi": "hoạt động",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/activity.mp3"
+    },
+    {
+      "word": "advice",
+      "ipa": "/ədˈvaɪs/",
+      "pos": "noun",
+      "vi": "lời khuyên",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/advice.mp3"
+    },
+    {
+      "word": "after",
+      "ipa": "/ˈæf.tər/",
+      "pos": "preposition",
+      "vi": "sau, sau khi",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/after.mp3"
+    },
+    {
+      "word": "alive",
+      "ipa": "/əˈlaɪv/",
+      "pos": "adjective",
+      "vi": "còn sống, tồn tại, được giữ gìn",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/alive.mp3"
+    },
+    {
+      "word": "all",
+      "ipa": "/ɔːl/",
+      "pos": "determiner",
+      "vi": "tất cả, khắp",
+      "key": false,
+      "audio": "audio/student1/unit5/vocabulary/all.mp3"
+    },
+    {
+      "word": "also",
+      "ipa": "/ˈɔːl.soʊ/",
+      "pos": "adverb",
+      "vi": "cũng, ngoài ra",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/also.mp3"
+    },
+    {
+      "word": "and",
+      "ipa": "/ænd/",
+      "pos": "conjunction",
+      "vi": "và",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/and.mp3"
+    },
+    {
+      "word": "are",
+      "ipa": "/ɑːr/",
+      "pos": "verb",
+      "vi": "là, thì, ở (chia số nhiều của be)",
+      "key": false,
+      "audio": "audio/student1/unit3/vocabulary/are.mp3"
+    },
+    {
+      "word": "at",
+      "ipa": "/æt/",
+      "pos": "preposition",
+      "vi": "ở, tại",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/at.mp3"
+    },
+    {
+      "word": "bad",
+      "ipa": "/bæd/",
+      "pos": "adjective",
+      "vi": "xấu, không tốt",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/bad.mp3"
+    },
+    {
+      "word": "balance",
+      "ipa": "/ˈbæl.əns/",
+      "pos": "verb / noun",
+      "vi": "cân bằng; sự cân bằng",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/balance.mp3"
+    },
+    {
+      "word": "banh",
+      "ipa": "/bɑːn/",
+      "pos": "noun",
+      "vi": "bánh (trong banh chung, banh tet)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/banh.mp3"
+    },
+    {
+      "word": "be",
+      "ipa": "/biː/",
+      "pos": "verb",
+      "vi": "thì, là, ở",
+      "key": false,
+      "audio": "audio/student1/unit5/vocabulary/be.mp3"
+    },
+    {
+      "word": "because",
+      "ipa": "/bɪˈkɔːz/",
+      "pos": "conjunction",
+      "vi": "bởi vì",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/because.mp3"
+    },
+    {
+      "word": "become",
+      "ipa": "/bɪˈkʌm/",
+      "pos": "verb",
+      "vi": "trở nên, trở thành",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/become.mp3"
+    },
+    {
+      "word": "bedroom",
+      "ipa": "/ˈbed.ruːm/",
+      "pos": "noun",
+      "vi": "phòng ngủ",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/bedroom.mp3"
+    },
+    {
+      "word": "before",
+      "ipa": "/bɪˈfɔːr/",
+      "pos": "preposition",
+      "vi": "trước, trước khi",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/before.mp3"
+    },
+    {
+      "word": "best",
+      "ipa": "/best/",
+      "pos": "adjective / adverb",
+      "vi": "tốt nhất, thích nhất",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/best.mp3"
+    },
+    {
+      "word": "better",
+      "ipa": "/ˈbet.ər/",
+      "pos": "adjective / adverb",
+      "vi": "tốt hơn (so sánh hơn của good/well)",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/better.mp3"
+    },
+    {
+      "word": "breaks",
+      "ipa": "/breɪks/",
+      "pos": "noun",
+      "vi": "giờ ra chơi, giờ giải lao (số nhiều của break)",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/breaks.mp3"
+    },
+    {
+      "word": "buy",
+      "ipa": "/baɪ/",
+      "pos": "verb",
+      "vi": "mua",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/buy.mp3"
+    },
+    {
+      "word": "can",
+      "ipa": "/kæn/",
+      "pos": "modal verb",
+      "vi": "có thể",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/can.mp3"
+    },
+    {
+      "word": "celebrate",
+      "ipa": "/ˈsel.ə.breɪt/",
+      "pos": "verb",
+      "vi": "tổ chức, ăn mừng",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/celebrate.mp3"
+    },
+    {
+      "word": "chat",
+      "ipa": "/tʃæt/",
+      "pos": "verb",
+      "vi": "trò chuyện, tán gẫu",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/chat.mp3"
+    },
+    {
+      "word": "children",
+      "ipa": "/ˈtʃɪl.drən/",
+      "pos": "noun",
+      "vi": "trẻ em (số nhiều của child)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/children.mp3"
+    },
+    {
+      "word": "chung",
+      "ipa": "/tʃʌŋ/",
+      "pos": "noun",
+      "vi": "chưng (trong bánh chưng)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/chung.mp3"
+    },
+    {
+      "word": "classroom",
+      "ipa": "/ˈklæs.ruːm/",
+      "pos": "noun",
+      "vi": "phòng học, lớp học",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/classroom.mp3"
+    },
+    {
+      "word": "clean",
+      "ipa": "/kliːn/",
+      "pos": "verb / adjective",
+      "vi": "dọn dẹp; sạch sẽ",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/clean.mp3"
+    },
+    {
+      "word": "clothes",
+      "ipa": "/kloʊðz/",
+      "pos": "noun",
+      "vi": "quần áo",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/clothes.mp3"
+    },
+    {
+      "word": "club",
+      "ipa": "/klʌb/",
+      "pos": "noun",
+      "vi": "câu lạc bộ",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/club.mp3"
+    },
+    {
+      "word": "clubs",
+      "ipa": "/klʌbz/",
+      "pos": "noun",
+      "vi": "các câu lạc bộ (số nhiều của club)",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/clubs.mp3"
+    },
+    {
+      "word": "comfortable",
+      "ipa": "/ˈkʌm.fər.tə.bəl/",
+      "pos": "adjective",
+      "vi": "thoải mái, dễ chịu",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/comfortable.mp3"
+    },
+    {
+      "word": "confident",
+      "ipa": "/ˈkɑːn.fɪ.dənt/",
+      "pos": "adjective",
+      "vi": "tự tin",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/confident.mp3"
+    },
+    {
+      "word": "country",
+      "ipa": "/ˈkʌn.tri/",
+      "pos": "noun",
+      "vi": "đất nước, quốc gia",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/country.mp3"
+    },
+    {
+      "word": "day",
+      "ipa": "/deɪ/",
+      "pos": "noun",
+      "vi": "ngày",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/day.mp3"
+    },
+    {
+      "word": "decorate",
+      "ipa": "/ˈdek.ə.reɪt/",
+      "pos": "verb",
+      "vi": "trang trí",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/decorate.mp3"
+    },
+    {
+      "word": "delicious",
+      "ipa": "/dɪˈlɪʃ.əs/",
+      "pos": "adjective",
+      "vi": "ngon miệng",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/delicious.mp3"
+    },
+    {
+      "word": "do",
+      "ipa": "/duː/",
+      "pos": "verb",
+      "vi": "làm; trợ động từ",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/do.mp3"
+    },
+    {
+      "word": "does",
+      "ipa": "/dʌz/",
+      "pos": "verb",
+      "vi": "trợ động từ ngôi 3 số ít của do",
+      "key": false,
+      "audio": "audio/student1/unit5/vocabulary/does.mp3"
+    },
+    {
+      "word": "during",
+      "ipa": "/ˈdʊr.ɪŋ/",
+      "pos": "preposition",
+      "vi": "trong suốt, trong dịp",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/during.mp3"
+    },
+    {
+      "word": "english",
+      "ipa": "/ˈɪŋ.ɡlɪʃ/",
+      "pos": "noun / adjective",
+      "vi": "tiếng Anh, thuộc tiếng Anh",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/english.mp3"
+    },
+    {
+      "word": "enjoy",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "pos": "verb",
+      "vi": "thích thú, tận hưởng",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/enjoy.mp3"
+    },
+    {
+      "word": "enjoying",
+      "ipa": "/ɪnˈdʒɔɪ.ɪŋ/",
+      "pos": "verb",
+      "vi": "tận hưởng (V-ing của enjoy)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/enjoying.mp3"
+    },
+    {
+      "word": "every",
+      "ipa": "/ˈev.ri/",
+      "pos": "determiner",
+      "vi": "mọi, mỗi",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/every.mp3"
+    },
+    {
+      "word": "everyone",
+      "ipa": "/ˈev.ri.wʌn/",
+      "pos": "pronoun",
+      "vi": "mọi người",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/everyone.mp3"
+    },
+    {
+      "word": "families",
+      "ipa": "/ˈfæm.ə.liz/",
+      "pos": "noun",
+      "vi": "các gia đình (số nhiều của family)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/families.mp3"
+    },
+    {
+      "word": "family",
+      "ipa": "/ˈfæm.ə.li/",
+      "pos": "noun",
+      "vi": "gia đình",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/family.mp3"
+    },
+    {
+      "word": "favorite",
+      "ipa": "/ˈfeɪ.vər.ɪt/",
+      "pos": "adjective",
+      "vi": "yêu thích (cách viết Anh-Mỹ)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/favorite.mp3"
+    },
+    {
+      "word": "february",
+      "ipa": "/ˈfeb.ru.er.i/",
+      "pos": "noun",
+      "vi": "tháng Hai",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/february.mp3"
+    },
+    {
+      "word": "feel",
+      "ipa": "/fiːl/",
+      "pos": "verb",
+      "vi": "cảm thấy",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/feel.mp3"
+    },
+    {
+      "word": "festival",
+      "ipa": "/ˈfes.tə.vəl/",
+      "pos": "noun",
+      "vi": "lễ hội",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/festival.mp3"
+    },
+    {
+      "word": "festivals",
+      "ipa": "/ˈfes.tə.vəlz/",
+      "pos": "noun",
+      "vi": "các lễ hội (số nhiều của festival)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/festivals.mp3"
+    },
+    {
+      "word": "finish",
+      "ipa": "/ˈfɪn.ɪʃ/",
+      "pos": "verb",
+      "vi": "hoàn thành, làm xong",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/finish.mp3"
+    },
+    {
+      "word": "flowers",
+      "ipa": "/ˈflaʊ.ərz/",
+      "pos": "noun",
+      "vi": "các loài hoa (số nhiều của flower)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/flowers.mp3"
+    },
+    {
+      "word": "food",
+      "ipa": "/fuːd/",
+      "pos": "noun",
+      "vi": "đồ ăn, thức ăn",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/food.mp3"
+    },
+    {
+      "word": "for",
+      "ipa": "/fɔːr/",
+      "pos": "preposition",
+      "vi": "cho, để, vì",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/for.mp3"
+    },
+    {
+      "word": "free",
+      "ipa": "/friː/",
+      "pos": "adjective",
+      "vi": "rảnh rỗi, tự do (free time: thời gian rảnh)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/free.mp3"
+    },
+    {
+      "word": "friends",
+      "ipa": "/frendz/",
+      "pos": "noun",
+      "vi": "bạn bè (số nhiều của friend)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/friends.mp3"
+    },
+    {
+      "word": "future",
+      "ipa": "/ˈfjuː.tʃər/",
+      "pos": "noun",
+      "vi": "tương lai",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/future.mp3"
+    },
+    {
+      "word": "games",
+      "ipa": "/ɡeɪmz/",
+      "pos": "noun",
+      "vi": "các trò chơi (số nhiều của game)",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/games.mp3"
+    },
+    {
+      "word": "get",
+      "ipa": "/ɡet/",
+      "pos": "verb",
+      "vi": "nhận được, tụ họp (get together)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/get.mp3"
+    },
+    {
+      "word": "give",
+      "ipa": "/ɡɪv/",
+      "pos": "verb",
+      "vi": "tặng, đưa, lì xì",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/give.mp3"
+    },
+    {
+      "word": "grandparents",
+      "ipa": "/ˈɡræn.per.ənts/",
+      "pos": "noun",
+      "vi": "ông bà",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/grandparents.mp3"
+    },
+    {
+      "word": "great",
+      "ipa": "/ɡreɪt/",
+      "pos": "adjective",
+      "vi": "tuyệt vời",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/great.mp3"
+    },
+    {
+      "word": "greet",
+      "ipa": "/ɡriːt/",
+      "pos": "verb",
+      "vi": "chào hỏi, chúc mừng",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/greet.mp3"
+    },
+    {
+      "word": "guitar",
+      "ipa": "/ɡɪˈtɑːr/",
+      "pos": "noun",
+      "vi": "đàn ghi-ta",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/guitar.mp3"
+    },
+    {
+      "word": "happy",
+      "ipa": "/ˈhæp.i/",
+      "pos": "adjective",
+      "vi": "vui vẻ, hạnh phúc",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/happy.mp3"
+    },
+    {
+      "word": "have",
+      "ipa": "/hæv/",
+      "pos": "verb",
+      "vi": "có, ăn (bữa ăn)",
+      "key": false,
+      "audio": "audio/student1/unit5/vocabulary/have.mp3"
+    },
+    {
+      "word": "hello",
+      "ipa": "/həˈloʊ/",
+      "pos": "interjection",
+      "vi": "xin chào",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/hello.mp3"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "pos": "verb",
+      "vi": "giúp đỡ",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/help.mp3"
+    },
+    {
+      "word": "helps",
+      "ipa": "/helps/",
+      "pos": "verb",
+      "vi": "giúp đỡ (ngôi 3 số ít của help)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/helps.mp3"
+    },
+    {
+      "word": "hobbies",
+      "ipa": "/ˈhɑː.biz/",
+      "pos": "noun",
+      "vi": "các sở thích (số nhiều của hobby)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/hobbies.mp3"
+    },
+    {
+      "word": "holiday",
+      "ipa": "/ˈhɑː.lə.deɪ/",
+      "pos": "noun",
+      "vi": "kỳ nghỉ, ngày lễ",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/holiday.mp3"
+    },
+    {
+      "word": "home",
+      "ipa": "/hoʊm/",
+      "pos": "noun / adverb",
+      "vi": "nhà, ở nhà",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/home.mp3"
+    },
+    {
+      "word": "homework",
+      "ipa": "/ˈhoʊm.wɜːrk/",
+      "pos": "noun",
+      "vi": "bài tập về nhà",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/homework.mp3"
+    },
+    {
+      "word": "hour",
+      "ipa": "/ˈaʊ.ər/",
+      "pos": "noun",
+      "vi": "giờ đồng hồ",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/hour.mp3"
+    },
+    {
+      "word": "houses",
+      "ipa": "/ˈhaʊ.zɪz/",
+      "pos": "noun",
+      "vi": "những ngôi nhà (số nhiều của house)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/houses.mp3"
+    },
+    {
+      "word": "housework",
+      "ipa": "/ˈhaʊs.wɜːrk/",
+      "pos": "noun",
+      "vi": "việc nhà",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/housework.mp3"
+    },
+    {
+      "word": "how",
+      "ipa": "/haʊ/",
+      "pos": "adverb",
+      "vi": "như thế nào, bao nhiêu",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/how.mp3"
+    },
+    {
+      "word": "i",
+      "ipa": "/aɪ/",
+      "pos": "pronoun",
+      "vi": "tôi, em",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/i.mp3"
+    },
+    {
+      "word": "important",
+      "ipa": "/ɪmˈpɔːr.tənt/",
+      "pos": "adjective",
+      "vi": "quan trọng",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/important.mp3"
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "verb",
+      "vi": "cải thiện, nâng cao",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/improve.mp3"
+    },
+    {
+      "word": "in",
+      "ipa": "/ɪn/",
+      "pos": "preposition",
+      "vi": "trong, vào",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/in.mp3"
+    },
+    {
+      "word": "indoor",
+      "ipa": "/ˈɪn.dɔːr/",
+      "pos": "adjective",
+      "vi": "trong nhà",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/indoor.mp3"
+    },
+    {
+      "word": "interesting",
+      "ipa": "/ˈɪn.trə.stɪŋ/",
+      "pos": "adjective",
+      "vi": "thú vị, hấp dẫn",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/interesting.mp3"
+    },
+    {
+      "word": "is",
+      "ipa": "/ɪz/",
+      "pos": "verb",
+      "vi": "là, thì, ở (ngôi 3 số ít của be)",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/is.mp3"
+    },
+    {
+      "word": "it",
+      "ipa": "/ɪt/",
+      "pos": "pronoun",
+      "vi": "nó, điều đó",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/it.mp3"
+    },
+    {
+      "word": "january",
+      "ipa": "/ˈdʒæn.ju.er.i/",
+      "pos": "noun",
+      "vi": "tháng Một",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/january.mp3"
+    },
+    {
+      "word": "join",
+      "ipa": "/dʒɔɪn/",
+      "pos": "verb",
+      "vi": "tham gia",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/join.mp3"
+    },
+    {
+      "word": "joining",
+      "ipa": "/ˈdʒɔɪ.nɪŋ/",
+      "pos": "verb",
+      "vi": "việc tham gia (V-ing của join)",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/joining.mp3"
+    },
+    {
+      "word": "keep",
+      "ipa": "/kiːp/",
+      "pos": "verb",
+      "vi": "giữ, duy trì",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/keep.mp3"
+    },
+    {
+      "word": "language",
+      "ipa": "/ˈlæŋ.ɡwɪdʒ/",
+      "pos": "noun",
+      "vi": "ngôn ngữ",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/language.mp3"
+    },
+    {
+      "word": "learn",
+      "ipa": "/lɜːrn/",
+      "pos": "verb",
+      "vi": "học, học hỏi",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/learn.mp3"
+    },
+    {
+      "word": "leisure",
+      "ipa": "/ˈliː.ʒər/",
+      "pos": "noun",
+      "vi": "thời gian rảnh rỗi, sự giải trí",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/leisure.mp3"
+    },
+    {
+      "word": "like",
+      "ipa": "/laɪk/",
+      "pos": "verb",
+      "vi": "thích (would like: muốn)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/like.mp3"
+    },
+    {
+      "word": "listen",
+      "ipa": "/ˈlɪs.ən/",
+      "pos": "verb",
+      "vi": "nghe, lắng nghe",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/listen.mp3"
+    },
+    {
+      "word": "listening",
+      "ipa": "/ˈlɪs.ən.ɪŋ/",
+      "pos": "noun / verb",
+      "vi": "kỹ năng nghe, việc lắng nghe",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/listening.mp3"
+    },
+    {
+      "word": "long",
+      "ipa": "/lɔːŋ/",
+      "pos": "adjective",
+      "vi": "dài",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/long.mp3"
+    },
+    {
+      "word": "love",
+      "ipa": "/lʌv/",
+      "pos": "verb",
+      "vi": "yêu thích",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/love.mp3"
+    },
+    {
+      "word": "lucky",
+      "ipa": "/ˈlʌk.i/",
+      "pos": "adjective",
+      "vi": "may mắn (lucky money: tiền lì xì)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/lucky.mp3"
+    },
+    {
+      "word": "make",
+      "ipa": "/meɪk/",
+      "pos": "verb",
+      "vi": "làm, tạo ra, kết (bạn)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/make.mp3"
+    },
+    {
+      "word": "makes",
+      "ipa": "/meɪks/",
+      "pos": "verb",
+      "vi": "làm cho, khiến cho (ngôi 3 số ít của make)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/makes.mp3"
+    },
+    {
+      "word": "me",
+      "ipa": "/miː/",
+      "pos": "pronoun",
+      "vi": "tôi, mình (tân ngữ của I)",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/me.mp3"
+    },
+    {
+      "word": "meals",
+      "ipa": "/miːlz/",
+      "pos": "noun",
+      "vi": "các bữa ăn (số nhiều của meal)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/meals.mp3"
+    },
+    {
+      "word": "media",
+      "ipa": "/ˈmiː.di.ə/",
+      "pos": "noun",
+      "vi": "phương tiện truyền thông (social media: mạng xã hội)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/media.mp3"
+    },
+    {
+      "word": "money",
+      "ipa": "/ˈmʌn.i/",
+      "pos": "noun",
+      "vi": "tiền (lucky money: tiền lì xì)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/money.mp3"
+    },
+    {
+      "word": "more",
+      "ipa": "/mɔːr/",
+      "pos": "adverb / determiner",
+      "vi": "hơn, nhiều hơn",
+      "key": false,
+      "audio": "audio/student1/unit3/vocabulary/more.mp3"
+    },
+    {
+      "word": "most",
+      "ipa": "/moʊst/",
+      "pos": "adverb / determiner",
+      "vi": "nhất (so sánh nhất)",
+      "key": false,
+      "audio": "audio/student1/unit5/vocabulary/most.mp3"
+    },
+    {
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "pos": "determiner / adverb",
+      "vi": "nhiều (dùng cho danh từ không đếm được)",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/much.mp3"
+    },
+    {
+      "word": "music",
+      "ipa": "/ˈmjuː.zɪk/",
+      "pos": "noun",
+      "vi": "âm nhạc",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/music.mp3"
+    },
+    {
+      "word": "my",
+      "ipa": "/maɪ/",
+      "pos": "determiner",
+      "vi": "của tôi",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/my.mp3"
+    },
+    {
+      "word": "nam",
+      "ipa": "/nɑːm/",
+      "pos": "noun",
+      "vi": "Nam (trong Viet Nam)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/nam.mp3"
+    },
+    {
+      "word": "name",
+      "ipa": "/neɪm/",
+      "pos": "noun",
+      "vi": "tên",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/name.mp3"
+    },
+    {
+      "word": "new",
+      "ipa": "/nuː/",
+      "pos": "adjective",
+      "vi": "mới",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/new.mp3"
+    },
+    {
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "pos": "adjective",
+      "vi": "đẹp, tử tế",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/nice.mp3"
+    },
+    {
+      "word": "noise",
+      "ipa": "/nɔɪz/",
+      "pos": "noun",
+      "vi": "tiếng ồn",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/noise.mp3"
+    },
+    {
+      "word": "often",
+      "ipa": "/ˈɔːf.ən/",
+      "pos": "adverb",
+      "vi": "thường xuyên",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/often.mp3"
+    },
+    {
+      "word": "on",
+      "ipa": "/ɑːn/",
+      "pos": "preposition",
+      "vi": "trên, vào (dịp/ngày)",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/on.mp3"
+    },
+    {
+      "word": "one",
+      "ipa": "/wʌn/",
+      "pos": "number",
+      "vi": "một",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/one.mp3"
+    },
+    {
+      "word": "or",
+      "ipa": "/ɔːr/",
+      "pos": "conjunction",
+      "vi": "hoặc",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/or.mp3"
+    },
+    {
+      "word": "other",
+      "ipa": "/ˈʌð.ər/",
+      "pos": "determiner / adjective",
+      "vi": "khác (each other: lẫn nhau)",
+      "key": false,
+      "audio": "audio/student1/unit3/vocabulary/other.mp3"
+    },
+    {
+      "word": "our",
+      "ipa": "/ˈaʊ.ər/",
+      "pos": "determiner",
+      "vi": "của chúng tôi, của chúng ta",
+      "key": false,
+      "audio": "audio/student1/unit5/vocabulary/our.mp3"
+    },
+    {
+      "word": "outdoor",
+      "ipa": "/ˈaʊt.dɔːr/",
+      "pos": "adjective",
+      "vi": "ngoài trời",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/outdoor.mp3"
+    },
+    {
+      "word": "outside",
+      "ipa": "/ˌaʊtˈsaɪd/",
+      "pos": "preposition / adverb",
+      "vi": "bên ngoài",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/outside.mp3"
+    },
+    {
+      "word": "over",
+      "ipa": "/ˈoʊ.vər/",
+      "pos": "preposition",
+      "vi": "khắp (all over: khắp nơi)",
+      "key": false,
+      "audio": "audio/student1/unit5/vocabulary/over.mp3"
+    },
+    {
+      "word": "people",
+      "ipa": "/ˈpiː.pəl/",
+      "pos": "noun",
+      "vi": "mọi người, con người",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/people.mp3"
+    },
+    {
+      "word": "place",
+      "ipa": "/pleɪs/",
+      "pos": "noun",
+      "vi": "địa điểm, nơi chốn (take place: diễn ra)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/place.mp3"
+    },
+    {
+      "word": "play",
+      "ipa": "/pleɪ/",
+      "pos": "verb",
+      "vi": "chơi (thể thao, nhạc cụ, trò chơi)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/play.mp3"
+    },
+    {
+      "word": "polite",
+      "ipa": "/pəˈlaɪt/",
+      "pos": "adjective",
+      "vi": "lịch sự, lễ phép",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/polite.mp3"
+    },
+    {
+      "word": "pop",
+      "ipa": "/pɑːp/",
+      "pos": "noun",
+      "vi": "nhạc pop",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/pop.mp3"
+    },
+    {
+      "word": "practise",
+      "ipa": "/ˈpræk.tɪs/",
+      "pos": "verb",
+      "vi": "luyện tập, thực hành (cách viết Anh-Anh của practice)",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/practise.mp3"
+    },
+    {
+      "word": "prefer",
+      "ipa": "/prɪˈfɜːr/",
+      "pos": "verb",
+      "vi": "thích hơn",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/prefer.mp3"
+    },
+    {
+      "word": "prepare",
+      "ipa": "/prɪˈper/",
+      "pos": "verb",
+      "vi": "chuẩn bị",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/prepare.mp3"
+    },
+    {
+      "word": "relatives",
+      "ipa": "/ˈrel.ə.tɪvz/",
+      "pos": "noun",
+      "vi": "họ hàng, người thân (số nhiều của relative)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/relatives.mp3"
+    },
+    {
+      "word": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pos": "verb",
+      "vi": "thư giãn, nghỉ ngơi",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/relax.mp3"
+    },
+    {
+      "word": "respect",
+      "ipa": "/rɪˈspekt/",
+      "pos": "verb / noun",
+      "vi": "tôn trọng; sự kính trọng",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/respect.mp3"
+    },
+    {
+      "word": "reunion",
+      "ipa": "/riˈjuː.njən/",
+      "pos": "noun",
+      "vi": "sự đoàn tụ, sum họp (family reunion)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/reunion.mp3"
+    },
+    {
+      "word": "say",
+      "ipa": "/seɪ/",
+      "pos": "verb",
+      "vi": "nói",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/say.mp3"
+    },
+    {
+      "word": "school",
+      "ipa": "/skuːl/",
+      "pos": "noun",
+      "vi": "trường học",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/school.mp3"
+    },
+    {
+      "word": "schoolwork",
+      "ipa": "/ˈskuːl.wɜːrk/",
+      "pos": "noun",
+      "vi": "việc học ở trường, bài vở",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/schoolwork.mp3"
+    },
+    {
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "pos": "modal verb",
+      "vi": "nên",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/should.mp3"
+    },
+    {
+      "word": "shouldn't",
+      "ipa": "/ˈʃʊd.ənt/",
+      "pos": "modal verb",
+      "vi": "không nên (viết tắt của should not)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/shouldnt.mp3"
+    },
+    {
+      "word": "show",
+      "ipa": "/ʃoʊ/",
+      "pos": "verb",
+      "vi": "thể hiện, bày tỏ",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/show.mp3"
+    },
+    {
+      "word": "sing",
+      "ipa": "/sɪŋ/",
+      "pos": "verb",
+      "vi": "hát",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/sing.mp3"
+    },
+    {
+      "word": "skills",
+      "ipa": "/skɪlz/",
+      "pos": "noun",
+      "vi": "các kỹ năng (số nhiều của skill)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/skills.mp3"
+    },
+    {
+      "word": "social",
+      "ipa": "/ˈsoʊ.ʃəl/",
+      "pos": "adjective",
+      "vi": "thuộc xã hội (social media: mạng xã hội)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/social.mp3"
+    },
+    {
+      "word": "sometimes",
+      "ipa": "/ˈsʌm.taɪmz/",
+      "pos": "adverb",
+      "vi": "thỉnh thoảng",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/sometimes.mp3"
+    },
+    {
+      "word": "songs",
+      "ipa": "/sɔːŋz/",
+      "pos": "noun",
+      "vi": "các bài hát (số nhiều của song)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/songs.mp3"
+    },
+    {
+      "word": "speak",
+      "ipa": "/spiːk/",
+      "pos": "verb",
+      "vi": "nói (ngôn ngữ)",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/speak.mp3"
+    },
+    {
+      "word": "speaking",
+      "ipa": "/ˈspiː.kɪŋ/",
+      "pos": "noun / verb",
+      "vi": "kỹ năng nói, việc nói",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/speaking.mp3"
+    },
+    {
+      "word": "spend",
+      "ipa": "/spend/",
+      "pos": "verb",
+      "vi": "dành (thời gian)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/spend.mp3"
+    },
+    {
+      "word": "students",
+      "ipa": "/ˈstuː.dənts/",
+      "pos": "noun",
+      "vi": "các học sinh (số nhiều của student)",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/students.mp3"
+    },
+    {
+      "word": "takes",
+      "ipa": "/teɪks/",
+      "pos": "verb",
+      "vi": "diễn ra (takes place - ngôi 3 số ít của take)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/takes.mp3"
+    },
+    {
+      "word": "talk",
+      "ipa": "/tɔːk/",
+      "pos": "verb",
+      "vi": "nói chuyện, trình bày",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/talk.mp3"
+    },
+    {
+      "word": "teach",
+      "ipa": "/tiːtʃ/",
+      "pos": "verb",
+      "vi": "dạy, chỉ bảo",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/teach.mp3"
+    },
+    {
+      "word": "team",
+      "ipa": "/tiːm/",
+      "pos": "noun",
+      "vi": "nhóm, đội",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/team.mp3"
+    },
+    {
+      "word": "teenagers",
+      "ipa": "/ˈtiːnˌeɪ.dʒərz/",
+      "pos": "noun",
+      "vi": "thanh thiếu niên (số nhiều của teenager)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/teenagers.mp3"
+    },
+    {
+      "word": "tet",
+      "ipa": "/tet/",
+      "pos": "noun",
+      "vi": "Tết Nguyên Đán (bánh tét khi ghép banh tet)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/tet.mp3"
+    },
+    {
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "pos": "verb",
+      "vi": "cảm ơn",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/thank.mp3"
+    },
+    {
+      "word": "the",
+      "ipa": "/ðə/",
+      "pos": "article",
+      "vi": "mạo từ xác định",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/the.mp3"
+    },
+    {
+      "word": "their",
+      "ipa": "/ðer/",
+      "pos": "determiner",
+      "vi": "của họ",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/their.mp3"
+    },
+    {
+      "word": "them",
+      "ipa": "/ðem/",
+      "pos": "pronoun",
+      "vi": "họ, chúng (tân ngữ của they)",
+      "key": false,
+      "audio": "audio/student1/unit5/vocabulary/them.mp3"
+    },
+    {
+      "word": "they",
+      "ipa": "/ðeɪ/",
+      "pos": "pronoun",
+      "vi": "họ, chúng",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/they.mp3"
+    },
+    {
+      "word": "things",
+      "ipa": "/θɪŋz/",
+      "pos": "noun",
+      "vi": "những điều, thứ (số nhiều của thing)",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/things.mp3"
+    },
+    {
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "pos": "verb",
+      "vi": "nghĩ, cho rằng",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/think.mp3"
+    },
+    {
+      "word": "this",
+      "ipa": "/ðɪs/",
+      "pos": "determiner",
+      "vi": "này",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/this.mp3"
+    },
+    {
+      "word": "through",
+      "ipa": "/θruː/",
+      "pos": "preposition",
+      "vi": "thông qua, qua",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/through.mp3"
+    },
+    {
+      "word": "time",
+      "ipa": "/taɪm/",
+      "pos": "noun",
+      "vi": "thời gian",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/time.mp3"
+    },
+    {
+      "word": "timetable",
+      "ipa": "/ˈtaɪmˌteɪ.bəl/",
+      "pos": "noun",
+      "vi": "thời gian biểu, thời khóa biểu",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/timetable.mp3"
+    },
+    {
+      "word": "to",
+      "ipa": "/tuː/",
+      "pos": "preposition",
+      "vi": "tới, để",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/to.mp3"
+    },
+    {
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "pos": "adverb / noun",
+      "vi": "hôm nay",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/today.mp3"
+    },
+    {
+      "word": "together",
+      "ipa": "/təˈɡeð.ər/",
+      "pos": "adverb",
+      "vi": "cùng nhau",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/together.mp3"
+    },
+    {
+      "word": "traditional",
+      "ipa": "/trəˈdɪʃ.ən.əl/",
+      "pos": "adjective",
+      "vi": "truyền thống",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/traditional.mp3"
+    },
+    {
+      "word": "traditions",
+      "ipa": "/trəˈdɪʃ.ənz/",
+      "pos": "noun",
+      "vi": "các truyền thống (số nhiều của tradition)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/traditions.mp3"
+    },
+    {
+      "word": "try",
+      "ipa": "/traɪ/",
+      "pos": "verb",
+      "vi": "thử, cố gắng",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/try.mp3"
+    },
+    {
+      "word": "us",
+      "ipa": "/ʌs/",
+      "pos": "pronoun",
+      "vi": "chúng tôi, chúng ta (tân ngữ của we)",
+      "key": false,
+      "audio": "audio/student1/unit3/vocabulary/us.mp3"
+    },
+    {
+      "word": "useful",
+      "ipa": "/ˈjuːs.fəl/",
+      "pos": "adjective",
+      "vi": "hữu ích, có ích",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/useful.mp3"
+    },
+    {
+      "word": "usually",
+      "ipa": "/ˈjuː.ʒu.ə.li/",
+      "pos": "adverb",
+      "vi": "thường xuyên",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/usually.mp3"
+    },
+    {
+      "word": "very",
+      "ipa": "/ˈver.i/",
+      "pos": "adverb",
+      "vi": "rất",
+      "key": false,
+      "audio": "audio/student1/unit5/vocabulary/very.mp3"
+    },
+    {
+      "word": "videos",
+      "ipa": "/ˈvɪd.i.oʊz/",
+      "pos": "noun",
+      "vi": "các video (số nhiều của video)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/videos.mp3"
+    },
+    {
+      "word": "viet",
+      "ipa": "/vjɛt/",
+      "pos": "noun",
+      "vi": "Việt (trong Viet Nam)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/viet.mp3"
+    },
+    {
+      "word": "vietnamese",
+      "ipa": "/ˌviː.et.nəˈmiːz/",
+      "pos": "adjective / noun",
+      "vi": "thuộc Việt Nam, người/tiếng Việt",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/vietnamese.mp3"
+    },
+    {
+      "word": "visit",
+      "ipa": "/ˈvɪz.ɪt/",
+      "pos": "verb",
+      "vi": "thăm, đến thăm",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/visit.mp3"
+    },
+    {
+      "word": "visitors",
+      "ipa": "/ˈvɪz.ɪ.tərz/",
+      "pos": "noun",
+      "vi": "du khách, khách đến thăm (số nhiều của visitor)",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/visitors.mp3"
+    },
+    {
+      "word": "want",
+      "ipa": "/wɑːnt/",
+      "pos": "verb",
+      "vi": "muốn",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/want.mp3"
+    },
+    {
+      "word": "watch",
+      "ipa": "/wɑːtʃ/",
+      "pos": "verb",
+      "vi": "xem",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/watch.mp3"
+    },
+    {
+      "word": "way",
+      "ipa": "/weɪ/",
+      "pos": "noun",
+      "vi": "cách, con đường (on the way: trên đường)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/way.mp3"
+    },
+    {
+      "word": "we",
+      "ipa": "/wiː/",
+      "pos": "pronoun",
+      "vi": "chúng tôi, chúng ta",
+      "key": false,
+      "audio": "audio/student1/unit5/vocabulary/we.mp3"
+    },
+    {
+      "word": "wear",
+      "ipa": "/wer/",
+      "pos": "verb",
+      "vi": "mặc, đội, đeo",
+      "key": true,
+      "audio": "audio/student1/unit5/vocabulary/wear.mp3"
+    },
+    {
+      "word": "what",
+      "ipa": "/wɑːt/",
+      "pos": "pronoun / determiner",
+      "vi": "cái gì, gì",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/what.mp3"
+    },
+    {
+      "word": "why",
+      "ipa": "/waɪ/",
+      "pos": "adverb",
+      "vi": "tại sao",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/why.mp3"
+    },
+    {
+      "word": "with",
+      "ipa": "/wɪð/",
+      "pos": "preposition",
+      "vi": "với, cùng với",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/with.mp3"
+    },
+    {
+      "word": "words",
+      "ipa": "/wɜːrdz/",
+      "pos": "noun",
+      "vi": "các từ vựng (số nhiều của word)",
+      "key": true,
+      "audio": "audio/student1/unit1/vocabulary/words.mp3"
+    },
+    {
+      "word": "work",
+      "ipa": "/wɜːrk/",
+      "pos": "verb / noun",
+      "vi": "làm việc; công việc",
+      "key": true,
+      "audio": "audio/student1/unit3/vocabulary/work.mp3"
+    },
+    {
+      "word": "would",
+      "ipa": "/wʊd/",
+      "pos": "modal verb",
+      "vi": "sẽ (would like: muốn)",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/would.mp3"
+    },
+    {
+      "word": "yes",
+      "ipa": "/jes/",
+      "pos": "interjection",
+      "vi": "vâng, có",
+      "key": false,
+      "audio": "audio/student1/unit3/vocabulary/yes.mp3"
+    },
+    {
+      "word": "you",
+      "ipa": "/juː/",
+      "pos": "pronoun",
+      "vi": "bạn, các bạn",
+      "key": false,
+      "audio": "audio/student1/unit1/vocabulary/you.mp3"
+    },
+    {
+      "word": "your",
+      "ipa": "/jʊr/",
+      "pos": "determiner",
+      "vi": "của bạn",
+      "key": false,
+      "audio": "audio/student1/unit3/vocabulary/your.mp3"
+    }
+  ]
+}
